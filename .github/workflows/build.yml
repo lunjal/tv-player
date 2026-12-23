@@ -13,7 +13,8 @@ jobs:
       - uses: android-actions/setup-android@v3
         with:
           packages: platform-tools platforms;android-34 build-tools;34.0.0
-      - run: chmod +x gradlew && ./gradlew assembleRelease
+      - uses: gradle/actions/setup-gradle@v4
+      - run: gradle assembleRelease --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: tv-player-apk
