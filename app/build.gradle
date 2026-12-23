@@ -1,5 +1,6 @@
 apply plugin: 'com.android.application'
 android {
+    namespace 'com.lunjal.tvplayer'
     compileSdkVersion 34
     defaultConfig {
         applicationId "com.lunjal.tvplayer"
